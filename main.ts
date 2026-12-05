@@ -29,7 +29,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Your microwave nuked my signal the second you hit Send on the big email. I was collateral damage.";
+  "Your microwave nuked my signal the second you hit Send on the all-hands email. I was collateral damage.";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {

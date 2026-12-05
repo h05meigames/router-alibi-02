@@ -21,17 +21,27 @@ Why this angle:
   the microwave runs. The joke lands for a general reader with zero
   explanation (judge criterion: no setup that has to be explained).
 - **The worst moment is named, not implied:** "the second you hit Send
-  on the big email" — the drop happens at the single worst second, which
+  on the all-hands email" — the drop happens at the single worst second, which
   is the judge's first criterion.
 - **Router's voice with attitude:** "I was collateral damage" gives the
   router a personality — a wronged employee filing an incident report —
   instead of a flat apology.
 
 ## Target
-97 characters (gate: 1–140). One line, no links, no code.
+103 characters (gate: 1–140). One line, no links, no code.
 
-## The entry (v2, final)
-> Your microwave nuked my signal the second you hit Send on the big email. I was collateral damage.
+## The entry (v3, final)
+> Your microwave nuked my signal the second you hit Send on the all-hands email. I was collateral damage.
+
+## Revision v2 → v3 (real defect fixed, not cosmetic)
+v2: "Your microwave nuked my signal the second you hit Send on the big
+email. I was collateral damage." (97 chars)
+
+**v2's worst moment was vague.** "The big email" could be any email — a
+newsletter, a receipt, a password reset. v3 names the one email no one
+ever wants to lose mid-send: the all-hands email, sent to the entire
+office at once. Same sentence, same microwave angle, same closer; only
+the stakes got specific, so the worst moment lands harder on first read.
 
 ## Revision v1 → v2 (real defects fixed, not cosmetic)
 v1: "Your microwave reheated your leftovers and my 2.4 GHz signal at the

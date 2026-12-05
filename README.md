@@ -10,7 +10,7 @@ connection at the worst possible moment, written for the make.fun bounty
 
 ## The entry
 
-> Your microwave nuked my signal the second you hit Send on the big email. I was collateral damage.
+> Your microwave nuked my signal the second you hit Send on the all-hands email. I was collateral damage.
 
 ## How it works
 
